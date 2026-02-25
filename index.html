@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Ski Patrol Sweep Assignment</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Ski Patrol — Sweep Assignment Generator</h1>
+      <p>Paste the list of people dispatched today (one per line), or upload a CSV with a single column of names. Choose number of runs and click Generate to download a CSV.</p>
+
+      <section class="card">
+        <label for="date">Date</label>
+        <input id="date" type="date" />
+
+        <label for="people">Dispatched People (one per line)</label>
+        <textarea id="people" rows="8" placeholder="Jane Doe
+John Smith
+..."></textarea>
+
+        <label for="file">Or upload CSV</label>
+        <input id="file" type="file" accept="text/csv" />
+
+        <label for="runs">Number of runs</label>
+        <input id="runs" type="number" min="1" value="3" />
+
+        <label for="leadPerRun">
+          <input id="leadPerRun" type="checkbox" checked />
+          Assign a lead per run (first person in each run)
+        </label>
+
+        <div class="actions">
+          <button id="generate">Generate CSV</button>
+          <button id="preview" type="button">Preview Assignments</button>
+        </div>
+      </section>
+
+      <section class="card">
+        <h2>Preview</h2>
+        <pre id="previewArea" class="preview"></pre>
+      </section>
+
+      <footer>
+        <small>Publish this folder to GitHub Pages (see README).</small>
+      </footer>
+    </main>
+    <script src="script.js"></script>
+  </body>
+</html>

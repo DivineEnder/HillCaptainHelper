@@ -2,7 +2,7 @@ name: Deploy Sweep Assignment to GitHub Pages
 
 on:
   push:
-    branches: [ main ]
+    branches: [ mainline ]
 
 jobs:
   deploy:
